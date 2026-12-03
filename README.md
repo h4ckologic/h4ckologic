@@ -9,10 +9,9 @@
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--                   PROFILE BADGES ROW                       -->
+<!--                   PROFILE LINKS ROW                        -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-[![Profile Views](https://komarev.com/ghpvc/?username=h4ckologic&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS&labelColor=0d1117)](https://github.com/h4ckologic)
 [![Twitter](https://img.shields.io/badge/@h4ckologic-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/h4ckologic)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Profile-%23494649.svg?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/h4ckologic)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Profile-%23F26922.svg?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h4ckologic)
@@ -294,7 +293,7 @@ Collection of security conference presentation slides covering mobile security, 
 
 <br/>
 
-> Presented at **HITB**, **Black Hat MEA**, **RomHack**, **Hack.lu**, **Hacktivity**, **BSides**, **Ekoparty**, and more.
+> Presented at **DEF CON**, **[un]prompted**, **HITB**, **Black Hat MEA**, **RomHack**, **Hack.lu**, **Hacktivity**, **BSides**, **Ekoparty**, and more.
 
 <br/>
 
@@ -304,58 +303,93 @@ Collection of security conference presentation slides covering mobile security, 
 <th align="left">Conference</th>
 <th align="left">Talk</th>
 <th align="center">Slides</th>
+<th align="center">Video</th>
+</tr>
+<!-- 2026: Newest first -->
+<tr>
+<td><img src="https://img.shields.io/badge/2026-DEF%20CON%2034-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
+<td>DEF CON 34 — Bug Bounty Village</td>
+<td>Killing AI Slop: A Multi-Model Orchestration Framework That Only Reports Findings It Can Prove <br/><sub>(co‑authored; presented with Armaan Pathan; co‑built with Hardik Mehta)</sub></td>
+<td align="center">—</td>
+<td align="center"><a href="https://www.youtube.com/watch?v=iOSaQX-uoNw">▶️</a></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/2026-unprompted%20II-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
+<td>[un]prompted II (San Francisco) — AI Harness Village</td>
+<td>Killing AI Slop: Building an Agentic DAST Scanner That Only Reports What It Can Prove <br/><sub>(with Armaan Pathan and Rajanish Pathak&nbsp;(JEER))</sub></td>
+<td align="center">—</td>
+<td align="center"><a href="https://www.youtube.com/watch?v=6Yrikx43UWU">▶️</a></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2026-IDSS-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
 <td>IDSS'26</td>
 <td>Deep Dive into Building Next-Gen Local AI Security Reviewers</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/IDSS'26%20Deep%20Dive%20into%20Building%20Next-Gen%20Local%20AI%20Security%20Reviewers.pdf">📄</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2025-Black%20Hat%20MEA-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
 <td>Black Hat MEA 2025</td>
 <td>FalconEYE — Local LLM Powered Code Review</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/BHMEA25_FalconEye.pdf">📄</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2025-Hack.lu-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
 <td>Hack.lu 2025</td>
 <td>Breaking into Android IPC Mechanisms through AIDL Fuzzing</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/Hack_Lu_Breaking%20into%20Android%20IPC%20Mechanisms%20through%20AIDL%20Fuzzing.pdf">📄</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=aNS6cScjKQA">▶️</a></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2024-HITB%20BKK-%23f39c12?style=flat-square&labelColor=0d1117"/></td>
 <td>HITB Bangkok</td>
 <td>AI-Assisted Code Review</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/AI_ASSISTED_CODE_REVIEW_HITB.pdf">📄</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2024-BSides%20AMD-%23f39c12?style=flat-square&labelColor=0d1117"/></td>
 <td>BSides Ahmedabad 0x05</td>
 <td>Breaking into Android IPC Mechanisms through Advanced AIDL Fuzzing</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/Breaking%20into%20Android%20IPC%20Mechanisms%20through%20Advanced%20AIDL%20Fuzzing.pdf">📄</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=3PDs5foTKT4">▶️</a></td>
+</tr>
+<!-- 2023: Split by venue to pair slides with videos -->
+<tr>
+<td><img src="https://img.shields.io/badge/2023-RomHack-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
+<td>RomHack 2023</td>
+<td>Hacking into iOS's VoLTE Implementation <em>(CVE-2021-31001)</em></td>
+<td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/RomHack23%20-%20VoLTE%20presentation.pdf">📄</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=B-Nw5_9VFPQ">▶️</a></td>
 </tr>
 <tr>
-<td><img src="https://img.shields.io/badge/2023-Multi--Con-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
-<td>RomHack · HITB HKT · BSides AMD</td>
+<td><img src="https://img.shields.io/badge/2023-HITB%20HKT-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
+<td>HITB HKT 2023</td>
 <td>Hacking into iOS's VoLTE Implementation <em>(CVE-2021-31001)</em></td>
-<td align="center">
-  <a href="https://github.com/h4ckologic/Talks/blob/main/RomHack23%20-%20VoLTE%20presentation.pdf">📄</a>
-  <a href="https://github.com/h4ckologic/Talks/blob/main/HITB%20-%20VoLTE%20presentation.pdf">📄</a>
-  <a href="https://github.com/h4ckologic/Talks/blob/main/BsidesAhmedabad%20-%20VoLTE%20presentation.pdf">📄</a>
-</td>
+<td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/HITB%20-%20VoLTE%20presentation.pdf">📄</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=07zYupFwtQ0">▶️</a></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/2023-BSides%20AMD-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
+<td>BSides Ahmedabad 2023</td>
+<td>Hacking into iOS's VoLTE Implementation <em>(CVE-2021-31001)</em></td>
+<td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/BsidesAhmedabad%20-%20VoLTE%20presentation.pdf">📄</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=BJ95zihVUY0">▶️</a></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2020-Multi--Con-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
 <td>NoNameCon · Ekoparty · Hacktivity</td>
 <td>Demystifying the Server Side</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/Hacktivity%20-%20Demystifying%20the%20Server%20Side.pdf">📄</a></td>
+<td align="center"><a href="https://www.youtube.com/watch?v=gluSEBZpplQ">▶️</a></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2019-Null%20Dubai-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
 <td>Null Dubai</td>
 <td>SSRF — Make the Cloud Rain</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/SSRF%20Make%20the%20Cloud%20Rain.pdf">📄</a></td>
+<td align="center"></td>
 </tr>
 </table>
 
