@@ -307,18 +307,18 @@ Collection of security conference presentation slides covering mobile security, 
 </tr>
 <!-- 2026: Newest first -->
 <tr>
+<td><img src="https://img.shields.io/badge/2026-unprompted%20II-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
+<td>[un]prompted II (San Francisco) — AI Harness Village</td>
+<td>Killing AI Slop: Building an Agentic DAST Scanner That Only Reports What It Can Prove <br/><sub>(co‑presented with Armaan Pathan)</sub></td>
+<td align="center">—</td>
+<td align="center"><a href="https://www.youtube.com/watch?v=6Yrikx43UWU">▶️</a></td>
+</tr>
+<tr>
 <td><img src="https://img.shields.io/badge/2026-DEF%20CON%2034-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
 <td>DEF CON 34 — Bug Bounty Village</td>
 <td>Killing AI Slop: A Multi-Model Orchestration Framework That Only Reports Findings It Can Prove <br/><sub>(co‑authored; presented with Armaan Pathan; co‑built with Hardik Mehta)</sub></td>
 <td align="center">—</td>
 <td align="center"><a href="https://www.youtube.com/watch?v=iOSaQX-uoNw">▶️</a></td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/2026-unprompted%20II-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
-<td>[un]prompted II (San Francisco) — AI Harness Village</td>
-<td>Killing AI Slop: Building an Agentic DAST Scanner That Only Reports What It Can Prove <br/><sub>(with Armaan Pathan and Rajanish Pathak&nbsp;(JEER))</sub></td>
-<td align="center">—</td>
-<td align="center"><a href="https://www.youtube.com/watch?v=6Yrikx43UWU">▶️</a></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2026-IDSS-%2300ff41?style=flat-square&labelColor=0d1117"/></td>
@@ -377,12 +377,27 @@ Collection of security conference presentation slides covering mobile security, 
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/BsidesAhmedabad%20-%20VoLTE%20presentation.pdf">📄</a></td>
 <td align="center"><a href="https://www.youtube.com/watch?v=BJ95zihVUY0">▶️</a></td>
 </tr>
+<!-- 2020: Split by venue; only Ekoparty has a verified video -->
 <tr>
-<td><img src="https://img.shields.io/badge/2020-Multi--Con-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
-<td>NoNameCon · Ekoparty · Hacktivity</td>
+<td><img src="https://img.shields.io/badge/2020-NoNameCon-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
+<td>NoNameCon 2020</td>
+<td>Demystifying the Server Side</td>
+<td align="center">—</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/2020-Ekoparty-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
+<td>Ekoparty 2020</td>
+<td>Demystifying the Server Side</td>
+<td align="center">—</td>
+<td align="center"><a href="https://www.youtube.com/watch?v=gluSEBZpplQ">▶️</a></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/2020-Hacktivity-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
+<td>Hacktivity 2020</td>
 <td>Demystifying the Server Side</td>
 <td align="center"><a href="https://github.com/h4ckologic/Talks/blob/main/Hacktivity%20-%20Demystifying%20the%20Server%20Side.pdf">📄</a></td>
-<td align="center"><a href="https://www.youtube.com/watch?v=gluSEBZpplQ">▶️</a></td>
+<td align="center"></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/2019-Null%20Dubai-%238b9da5?style=flat-square&labelColor=0d1117"/></td>
